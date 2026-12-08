@@ -1,8 +1,1 @@
-services:
-  - type: web
-    name: beauty-salon-bot
-    env: python
-    region: oregon
-    plan: free
-    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
-    startCommand: python bot.py
+
